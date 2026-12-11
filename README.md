@@ -1,4 +1,4 @@
-## Hallo, ich bin Ahmad Al Husseini 👋
+## Hallo, ich bin Ahmad Al Husseini 
 
 **Software Engineer** mit Schwerpunkt **Softwaretest und Qualitätssicherung**, auf dem Weg zum **Test Automation Engineer**.
 
